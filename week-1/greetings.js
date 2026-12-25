@@ -1,4 +1,4 @@
-const Greetings = "Hello Im my journey in Javascript and my Name is "
-let Name = "Josh"
+const greetings = "Hello Im my journey in Javascript and my Name is "
+const name = "Josh"
 
-console.log(Greetings + Name)
+console.log(greetings + name)
